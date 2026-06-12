@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_attention_macro",
+  "source_file": "노원구.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "%attention 매크로(노원구.sas 정의)를 공릉1동 데이터로 호출. PROC FREQ + PROC MEANS 시리즈 실행. 10행 인라인 데이터로 대체."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T17:11:45.266898+00:00",
+  "_captured_run_id": "r_019ebcd132c072c0bc8b3240332fdfe1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Library LIB assigned path=..",
+    "NOTE: Read 10 rows from DATALINES.",
+    "NOTE: Wrote lib.attgong1 (10 rows, 29 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR]"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_survey_format_freq",
+  "source_file": "노원구.sas",
+  "source_blob_sha": "",
+  "source_commit": "",
+  "tier": "real_data",
+  "notes": "노원구 축제 참석 여부 설문 분석. Excel 파일 대신 모의 19행 데이터 사용. PROC FORMAT 포맷 정의, DATA 단계 분류, PROC FREQ 및 PROC MEANS로 참석/미참석 그룹 분석. libname lib '.' 으로 경로 변경."
+}

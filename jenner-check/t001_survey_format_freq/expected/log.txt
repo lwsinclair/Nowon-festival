@@ -1,0 +1,54 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library LIB assigned path=..
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT aW defined (2 ranges).
+NOTE: FORMAT rW defined (5 ranges).
+NOTE: FORMAT b3W defined (6 ranges).
+NOTE: FORMAT b6W defined (5 ranges).
+NOTE: FORMAT c1W defined (2 ranges).
+NOTE: FORMAT c2W defined (6 ranges).
+NOTE: FORMAT c3W defined (19 ranges).
+NOTE: DATA lib.survey_xlsx
+
+NOTE: Processing inline DATALINES (19 lines)
+
+NOTE: Read 19 rows from DATALINES.
+NOTE: Wrote lib.survey_xlsx (19 rows, 50 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lib.sur
+
+
+NOTE: Read 19 rows from lib.survey_xlsx.
+NOTE: Wrote lib.sur (19 rows, 50 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA lib.nodistriatt lib.nodistriunatt
+
+NOTE: Multi-output DATA step splits stream into: lib.nodistriatt lib.nodistriunatt
+
+NOTE: Read 19 rows from lib.sur.
+NOTE: Wrote lib.nodistriatt (19 rows, 50 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_r51.spec.json
+NOTE: ODS plot written: freq_r52.spec.json
+NOTE: ODS plot written: freq_r53.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_r51.spec.json
+NOTE: ODS plot written: freq_r52.spec.json
+NOTE: ODS plot written: freq_r53.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

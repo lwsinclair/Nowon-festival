@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-12T17:10:18.320483Z",
+  "_captured_run_id": "r_019ebccfee2a7573a31afb461819142f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: Library LIB assigned path=..",
+    "NOTE: PROC FORMAT library=WORK",
+    "NOTE: FORMAT aW defined (2 ranges).",
+    "NOTE: FORMAT rW defined (5 ranges)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR]"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
